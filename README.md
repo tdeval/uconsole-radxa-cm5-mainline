@@ -15,7 +15,7 @@ Developed on `v7.1`, then rebuilt unchanged on `v7.2` from a clean checkout — 
 | Feature | State |
 |---|---|
 | LCD — TXW500170B0-BL (new, Dec 2025+) | ✅ works |
-| LCD — TXW500170B0 (original) | ⚠️ auto-detected, code path present, **untested** — reports welcome |
+| LCD — TXW500170B0 (original) | ✅ reported working by some owners, thanks to them ! |
 | GPU — Mali-G610 (panthor + Mesa panfrost) | ✅ GLES accelerated, glmark2 ≈ 2270 fullscreen |
 | Wayland — sway, labwc | ✅ works |
 | Internal keyboard + trackball | ✅ works |
